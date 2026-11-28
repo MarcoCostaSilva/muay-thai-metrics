@@ -1,0 +1,8 @@
+[project]
+name = "muaythai-metrics-backend"
+version = "0.2.0"
+description = "Núcleo de processamento e API do Muay Thai Metrics"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

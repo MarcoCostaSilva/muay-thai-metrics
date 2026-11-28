@@ -1,0 +1,3 @@
+# OPCIONAL: futuras aplicações de IA (classificador de golpes treinado, etc.). Não é usado hoje.
+-r requirements.txt
+torch>=2.2

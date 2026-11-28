@@ -1,0 +1,12 @@
+# Núcleo + API (Python 3.10+)
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9      # upload de vídeo (multipart)
+pydantic>=2.6
+PyJWT[crypto]>=2.8           # valida o token do Supabase
+numpy>=1.26
+scipy>=1.11                  # validação cruzada dos filtros/regressões (testes)
+pandas>=2.1                  # exportação CSV e resumos
+scikit-learn>=1.3            # validação cruzada da regressão de impacto (testes)
+opencv-python-headless>=4.9  # leitura de vídeo com timestamps (PTS)
+mediapipe>=0.10.14           # Pose Landmarker (Tasks API)
